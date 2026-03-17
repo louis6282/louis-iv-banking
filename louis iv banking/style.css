@@ -1,0 +1,96 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f8fc;
+}
+
+/* CENTER LOGIN */
+.center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* LOGIN BOX */
+.login-box {
+    background: white;
+    padding: 40px;
+    border-radius: 12px;
+    width: 300px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.login-box h2 {
+    color: #0a3d62;
+}
+
+.login-box input {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+.login-box button {
+    width: 100%;
+    padding: 10px;
+    background: #1e90ff;
+    border: none;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(90deg, #0a3d62, #1e90ff);
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+}
+
+/* DASHBOARD */
+.dashboard {
+    padding: 30px;
+}
+
+.balance-card {
+    background: linear-gradient(135deg, #1e90ff, #74b9ff);
+    color: white;
+    padding: 30px;
+    border-radius: 12px;
+}
+
+.actions {
+    margin: 20px 0;
+}
+
+.actions button {
+    margin-right: 10px;
+    padding: 10px 15px;
+    border: none;
+    background: #0a3d62;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.transactions {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+.transactions ul {
+    list-style: none;
+    padding: 0;
+}
+
+.transactions li {
+    padding: 8px 0;
+    border-bottom: 1px solid #eee;
+}
